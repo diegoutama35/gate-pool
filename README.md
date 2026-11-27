@@ -1,2 +1,5 @@
 # gate-pool
-Lightweight ClickHouse utilities and helpers (gate-pool)
+
+Lightweight `ClickHouse` utilities maintained by @diegoutama35.
+
+- Focus: Observability first: logs that answer the question.
